@@ -1,0 +1,28 @@
+CONTROL WORK 1. TASK 2B. VARIANT 15
+============================================================
+Source text:
+Hello, my phone is 291234567. His number is 299876543! Wrong numbers: 281234567, 29123456, 2912345670.
+Today is a good day? Please call me now!
+banana beauty black cloud stone sky tree phone 291111111.
+This is funny :) and this is sad :---(((. Word alpha brave clock drive.
+One two three four five six seven eight nine ten eleven twelve thirteen fourteen.
+============================================================
+Variant task results:
+Phone numbers with length 9 and starting with 29: ['291234567', '299876543', '291111111']
+Words where the second letter is consonant and the third is vowel: ['phone', 'Wrong', 'Please', 'black', 'cloud', 'stone', 'tree', 'phone', 'This', 'this', 'brave', 'clock', 'drive', 'One', 'two', 'eleven', 'twelve', 'thirteen']
+Number of words ending with consonant: 34
+Rounded average word length: 4
+Words with rounded average length: ['good', 'call', 'tree', 'This', 'this', 'Word', 'four', 'five', 'nine']
+Each seventh word: ['is', 'day', 'black', 'is', 'alpha', 'four', 'eleven']
+============================================================
+Common task results:
+Total sentences: 9
+Declarative sentences: 6
+Interrogative sentences: 1
+Imperative sentences: 2
+Average sentence length in characters: 24.44
+Average word length: 4.23
+Smileys count: 2
+============================================================
+Archive information:
+File in archive: result.txt, compressed size: 1412 bytes, original size: 1412 bytes
